@@ -1,0 +1,82 @@
+/* Estilos personalizados */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #343A40;
+    background-color: #F8F9FA;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: contain;
+    padding: 1rem;
+    background-color: #f8f9fa;
+}
+
+.btn-outline-primary:hover {
+    background-color: #007BFF;
+    color: white;
+}
+
+/* Estilos para el carrito */
+.carrito-item {
+    transition: background-color 0.2s;
+}
+
+.carrito-item:hover {
+    background-color: #f8f9fa;
+}
+
+/* Notificaciones */
+.alert {
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 150px;
+    }
+    
+    .carrito-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .carrito-item img {
+        margin-bottom: 10px;
+    }
+    
+    .btn-group {
+        margin-top: 10px;
+    }
+}
